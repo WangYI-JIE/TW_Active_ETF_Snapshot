@@ -333,143 +333,143 @@
     "9532.JP": 6042.0,
     "9697.JP": 4543.0,
     "9984.JP": 3318.0,
-    "AAPL.US": 341.43,
-    "ABBV.US": 293.04,
-    "ACN.US": 240.05,
-    "ADBE.US": 204.02,
-    "ADI.US": 327.89,
-    "AMAT.US": 296.9,
-    "AMD.US": 407.45,
-    "AMZN.US": 249.89,
-    "ANET.US": 188.07,
-    "ANT.US": 116.2,
-    "APH.US": 73.26,
-    "APP.US": 438.37,
-    "ARM.US": 152.12,
-    "ASML.US": 1247.01,
-    "AVGO.US": 322.66,
-    "AXON.US": 385.31,
-    "BABA.US": 85.29,
-    "BE.US": 180.31,
-    "BEAM.US": 27.45,
-    "BKNG.US": 151.58,
-    "BKR.US": 46.72,
-    "BLSH.US": 20.48,
-    "BMNR.US": 11.65,
-    "BMY.US": 61.0,
-    "BWXT.US": 126.24,
-    "CARR.US": 51.2,
-    "CDNS.US": 297.33,
-    "CIEN.US": 233.57,
-    "CLS.US": 198.4,
-    "CNC.US": 61.85,
-    "COHR.US": 239.19,
-    "CRCL.US": 45.88,
-    "CRDO.US": 86.78,
-    "CRL.US": 327.65,
-    "CRM.US": 169.42,
-    "CRSP.US": 44.62,
-    "CRWD.US": 234.57,
-    "CSCO.US": 116.08,
-    "DASH.US": 166.38,
-    "DDOG.US": 174.41,
-    "DELL.US": 329.99,
-    "EIX.US": 62.57,
-    "ESTC.US": 78.86,
-    "ETN.US": 319.93,
-    "FFIV.US": 387.27,
-    "FROG.US": 106.75,
-    "FSLY.US": 18.05,
-    "FTNT.US": 171.39,
-    "GE.US": 335.0,
-    "GENB.US": 11.43,
-    "GILD.US": 169.39,
-    "GLW.US": 101.04,
-    "GOOG.US": 268.34,
-    "GOOGL.US": 271.98,
-    "GWRE.US": 132.5,
-    "HBR.US": 6.39,
-    "HOOD.US": 69.2,
-    "HUBS.US": 173.48,
-    "HWM.US": 222.01,
-    "IBM.US": 278.38,
-    "ILMN.US": 201.6,
-    "INTC.US": 53.28,
-    "IOT.US": 40.83,
-    "JPM.US": 303.18,
-    "KLAC.US": 136.25,
-    "KRMN.US": 35.34,
-    "LITE.US": 552.6,
-    "LLY.US": 1369.98,
-    "LMND.US": 34.78,
-    "LMT.US": 618.35,
-    "LQDW.US": 22.54,
-    "LRCX.US": 177.87,
-    "MCHP.US": 57.2,
-    "MDB.US": 260.0,
-    "META.US": 649.34,
-    "MRK.US": 139.48,
-    "MRNA.US": 238.7,
-    "MRVL.US": 145.17,
-    "MSFT.US": 441.6,
-    "MU.US": 709.77,
-    "NEE.US": 82.43,
-    "NET.US": 330.87,
-    "NFLX.US": 59.99,
-    "NOW.US": 79.95,
-    "NTLA.US": 9.98,
-    "NTRA.US": 283.33,
-    "NTSK.US": 34.44,
-    "NU.US": 12.23,
-    "NVDA.US": 125.57,
-    "OKTA.US": 196.28,
-    "PANW.US": 439.12,
-    "PFE.US": 28.05,
-    "PLTR.US": 180.87,
-    "RBLX.US": 69.66,
-    "RBRK.US": 105.17,
-    "REGN.US": 1035.6,
-    "RIVN.US": 11.01,
-    "RKLB.US": 56.67,
-    "RXRX.US": 2.84,
-    "SEI.US": 63.99,
-    "SHOP.US": 146.2,
-    "SIMO.US": 146.93,
-    "SITM.US": 135.91,
-    "SKHY.US": 124.62,
-    "SMTC.US": 99.38,
-    "SN.US": 246.83,
-    "SNDK.US": 85.43,
-    "SNOW.US": 279.39,
-    "SOFI.US": 12.65,
-    "SPCX.US": 139.22,
-    "SPOT.US": 635.77,
-    "STX.US": 504.57,
-    "SWKS.US": 75.41,
-    "SYM.US": 31.97,
-    "TEAM.US": 128.5,
-    "TEM.US": 54.55,
-    "TER.US": 211.44,
-    "TLTW.US": 20.95,
-    "TSLA.US": 347.87,
-    "TSM.US": 324.26,
-    "TTWO.US": 225.8,
-    "TWLO.US": 169.13,
-    "TWST.US": 100.65,
-    "TXG.US": 58.49,
-    "TXN.US": 269.79,
-    "U.US": 52.49,
-    "UBER.US": 60.55,
-    "V.US": 430.51,
-    "VEEV.US": 270.39,
-    "VRT.US": 170.46,
-    "WDC.US": 296.74,
-    "WGS.US": 52.9,
-    "WPM.US": 132.85,
-    "WRBY.US": 21.81,
-    "XYZ.US": 73.7,
-    "ZM.US": 88.31,
-    "ZS.US": 262.33
+    "AAPL.US": 338.65,
+    "ABBV.US": 290.78,
+    "ACN.US": 238.93,
+    "ADBE.US": 207.89,
+    "ADI.US": 338.61,
+    "AMAT.US": 309.87,
+    "AMD.US": 420.28,
+    "AMZN.US": 252.39,
+    "ANET.US": 189.56,
+    "ANT.US": 121.64,
+    "APH.US": 74.54,
+    "APP.US": 448.53,
+    "ARM.US": 156.95,
+    "ASML.US": 1313.11,
+    "AVGO.US": 350.8,
+    "AXON.US": 394.08,
+    "BABA.US": 87.22,
+    "BE.US": 175.94,
+    "BEAM.US": 27.94,
+    "BKNG.US": 155.47,
+    "BKR.US": 46.39,
+    "BLSH.US": 21.15,
+    "BMNR.US": 11.31,
+    "BMY.US": 59.9,
+    "BWXT.US": 125.85,
+    "CARR.US": 50.17,
+    "CDNS.US": 300.29,
+    "CIEN.US": 243.01,
+    "CLS.US": 202.33,
+    "CNC.US": 60.89,
+    "COHR.US": 255.83,
+    "CRCL.US": 44.08,
+    "CRDO.US": 88.39,
+    "CRL.US": 326.71,
+    "CRM.US": 164.55,
+    "CRSP.US": 42.98,
+    "CRWD.US": 231.4,
+    "CSCO.US": 117.58,
+    "DASH.US": 172.37,
+    "DDOG.US": 165.35,
+    "DELL.US": 300.8,
+    "EIX.US": 60.62,
+    "ESTC.US": 77.0,
+    "ETN.US": 320.37,
+    "FFIV.US": 398.95,
+    "FROG.US": 103.68,
+    "FSLY.US": 17.55,
+    "FTNT.US": 173.11,
+    "GE.US": 346.19,
+    "GENB.US": 10.43,
+    "GILD.US": 166.23,
+    "GLW.US": 101.88,
+    "GOOG.US": 264.8,
+    "GOOGL.US": 268.85,
+    "GWRE.US": 129.96,
+    "HBR.US": 6.31,
+    "HOOD.US": 67.13,
+    "HUBS.US": 167.28,
+    "HWM.US": 234.27,
+    "IBM.US": 275.3,
+    "ILMN.US": 198.65,
+    "INTC.US": 54.65,
+    "IOT.US": 40.85,
+    "JPM.US": 302.9,
+    "KLAC.US": 142.1,
+    "KRMN.US": 34.37,
+    "LITE.US": 574.78,
+    "LLY.US": 1374.86,
+    "LMND.US": 35.72,
+    "LMT.US": 610.34,
+    "LQDW.US": 22.59,
+    "LRCX.US": 182.15,
+    "MCHP.US": 59.5,
+    "MDB.US": 252.28,
+    "META.US": 687.34,
+    "MRK.US": 139.17,
+    "MRNA.US": 235.11,
+    "MRVL.US": 148.86,
+    "MSFT.US": 439.91,
+    "MU.US": 756.75,
+    "NEE.US": 80.04,
+    "NET.US": 309.43,
+    "NFLX.US": 61.89,
+    "NOW.US": 75.55,
+    "NTLA.US": 9.95,
+    "NTRA.US": 284.15,
+    "NTSK.US": 33.51,
+    "NU.US": 12.62,
+    "NVDA.US": 127.53,
+    "OKTA.US": 195.5,
+    "PANW.US": 439.82,
+    "PFE.US": 27.82,
+    "PLTR.US": 179.83,
+    "RBLX.US": 71.58,
+    "RBRK.US": 104.25,
+    "REGN.US": 1041.1,
+    "RIVN.US": 11.98,
+    "RKLB.US": 55.84,
+    "RXRX.US": 2.79,
+    "SEI.US": 61.09,
+    "SHOP.US": 161.28,
+    "SIMO.US": 149.35,
+    "SITM.US": 147.71,
+    "SKHY.US": 128.85,
+    "SMTC.US": 104.2,
+    "SN.US": 241.23,
+    "SNDK.US": 85.59,
+    "SNOW.US": 265.0,
+    "SOFI.US": 12.74,
+    "SPCX.US": 144.76,
+    "SPOT.US": 633.95,
+    "STX.US": 509.54,
+    "SWKS.US": 78.21,
+    "SYM.US": 31.48,
+    "TEAM.US": 122.23,
+    "TEM.US": 55.05,
+    "TER.US": 225.77,
+    "TLTW.US": 20.99,
+    "TSLA.US": 349.17,
+    "TSM.US": 330.97,
+    "TTWO.US": 231.96,
+    "TWLO.US": 165.49,
+    "TWST.US": 98.44,
+    "TXG.US": 59.96,
+    "TXN.US": 275.85,
+    "U.US": 52.69,
+    "UBER.US": 60.37,
+    "V.US": 429.4,
+    "VEEV.US": 264.62,
+    "VRT.US": 172.29,
+    "WDC.US": 303.89,
+    "WGS.US": 49.58,
+    "WPM.US": 133.46,
+    "WRBY.US": 23.24,
+    "XYZ.US": 74.63,
+    "ZM.US": 87.23,
+    "ZS.US": 257.98
   },
   "changes": {
     "1101": -3.69,
@@ -803,143 +803,143 @@
     "9532.JP": -1.87,
     "9697.JP": -0.59,
     "9984.JP": -4.05,
-    "AAPL.US": -3.08,
-    "ABBV.US": 0.51,
-    "ACN.US": -1.5,
-    "ADBE.US": -1.96,
-    "ADI.US": -5.1,
-    "AMAT.US": -8.92,
-    "AMD.US": -6.94,
-    "AMZN.US": -2.97,
-    "ANET.US": -3.55,
-    "ANT.US": -1.92,
-    "APH.US": -5.25,
-    "APP.US": 0.31,
-    "ARM.US": -5.6,
-    "ASML.US": -4.75,
-    "AVGO.US": 1.99,
-    "AXON.US": -6.0,
-    "BABA.US": -2.58,
-    "BE.US": -6.86,
-    "BEAM.US": -6.92,
-    "BKNG.US": -2.47,
-    "BKR.US": -4.11,
-    "BLSH.US": -5.49,
-    "BMNR.US": -6.8,
-    "BMY.US": -2.17,
-    "BWXT.US": -6.58,
-    "CARR.US": -5.48,
-    "CDNS.US": -4.66,
-    "CIEN.US": -11.61,
-    "CLS.US": -2.19,
-    "CNC.US": -3.9,
-    "COHR.US": -0.65,
-    "CRCL.US": -5.95,
-    "CRDO.US": -7.92,
-    "CRL.US": -4.01,
-    "CRM.US": -3.06,
-    "CRSP.US": -3.79,
-    "CRWD.US": -4.79,
-    "CSCO.US": -3.72,
-    "DASH.US": -3.55,
-    "DDOG.US": -5.64,
-    "DELL.US": -6.79,
-    "EIX.US": -1.82,
-    "ESTC.US": -5.74,
-    "ETN.US": -4.94,
-    "FFIV.US": -3.5,
-    "FROG.US": -1.88,
-    "FSLY.US": -7.53,
-    "FTNT.US": -2.51,
-    "GE.US": -3.21,
-    "GENB.US": -6.77,
-    "GILD.US": -1.27,
-    "GLW.US": -6.88,
-    "GOOG.US": -3.68,
-    "GOOGL.US": -3.74,
-    "GWRE.US": -2.5,
-    "HBR.US": -3.08,
-    "HOOD.US": -6.93,
-    "HUBS.US": -3.17,
-    "HWM.US": -4.79,
-    "IBM.US": -1.84,
-    "ILMN.US": -4.88,
-    "INTC.US": -7.42,
-    "IOT.US": -2.13,
-    "JPM.US": -3.04,
-    "KLAC.US": -5.12,
-    "KRMN.US": 3.7,
-    "LITE.US": -5.15,
-    "LLY.US": -2.68,
-    "LMND.US": -6.46,
-    "LMT.US": -0.56,
-    "LQDW.US": -0.09,
-    "LRCX.US": -7.22,
-    "MCHP.US": -6.09,
-    "MDB.US": -3.93,
-    "META.US": -0.28,
-    "MRK.US": -1.71,
-    "MRNA.US": -4.66,
-    "MRVL.US": -5.66,
-    "MSFT.US": -3.56,
-    "MU.US": -3.97,
-    "NEE.US": -2.92,
-    "NET.US": -5.36,
-    "NFLX.US": 0.08,
-    "NOW.US": -4.8,
-    "NTLA.US": -9.44,
-    "NTRA.US": -4.95,
-    "NTSK.US": 0.32,
-    "NU.US": -6.14,
-    "NVDA.US": -5.46,
-    "OKTA.US": -5.89,
-    "PANW.US": -3.67,
-    "PFE.US": -1.13,
-    "PLTR.US": -4.0,
-    "RBLX.US": -0.54,
-    "RBRK.US": -4.02,
-    "REGN.US": -1.56,
-    "RIVN.US": 1.85,
-    "RKLB.US": -2.39,
-    "RXRX.US": -9.13,
-    "SEI.US": -7.13,
-    "SHOP.US": -5.11,
-    "SIMO.US": -5.5,
-    "SITM.US": -4.08,
-    "SKHY.US": -6.85,
-    "SMTC.US": -4.49,
-    "SN.US": -0.84,
-    "SNDK.US": -8.55,
-    "SNOW.US": -4.4,
-    "SOFI.US": -5.1,
-    "SPCX.US": 0.9,
-    "SPOT.US": -1.94,
-    "STX.US": -6.2,
-    "SWKS.US": -3.72,
-    "SYM.US": -10.17,
-    "TEAM.US": -3.81,
-    "TEM.US": -12.37,
-    "TER.US": -7.53,
-    "TLTW.US": 0.43,
-    "TSLA.US": -0.33,
-    "TSM.US": -5.03,
-    "TTWO.US": -6.12,
-    "TWLO.US": -6.52,
-    "TWST.US": -8.92,
-    "TXG.US": -7.79,
-    "TXN.US": -5.18,
-    "U.US": -3.07,
-    "UBER.US": -1.66,
-    "V.US": -2.09,
-    "VEEV.US": -2.11,
-    "VRT.US": -7.87,
-    "WDC.US": -5.83,
-    "WGS.US": -16.54,
-    "WPM.US": -7.5,
-    "WRBY.US": -10.98,
-    "XYZ.US": -4.93,
-    "ZM.US": -1.71,
-    "ZS.US": -4.63
+    "AAPL.US": -0.81,
+    "ABBV.US": -0.77,
+    "ACN.US": -0.47,
+    "ADBE.US": 1.9,
+    "ADI.US": 3.27,
+    "AMAT.US": 4.37,
+    "AMD.US": 3.15,
+    "AMZN.US": 1.0,
+    "ANET.US": 0.79,
+    "ANT.US": 4.68,
+    "APH.US": 1.75,
+    "APP.US": 2.32,
+    "ARM.US": 3.18,
+    "ASML.US": 5.3,
+    "AVGO.US": 8.72,
+    "AXON.US": 2.28,
+    "BABA.US": 2.26,
+    "BE.US": -2.42,
+    "BEAM.US": 1.79,
+    "BKNG.US": 2.57,
+    "BKR.US": -0.71,
+    "BLSH.US": 3.27,
+    "BMNR.US": -2.92,
+    "BMY.US": -1.8,
+    "BWXT.US": -0.31,
+    "CARR.US": -2.01,
+    "CDNS.US": 1.0,
+    "CIEN.US": 4.04,
+    "CLS.US": 1.98,
+    "CNC.US": -1.55,
+    "COHR.US": 6.96,
+    "CRCL.US": -3.92,
+    "CRDO.US": 1.86,
+    "CRL.US": -0.29,
+    "CRM.US": -2.87,
+    "CRSP.US": -3.68,
+    "CRWD.US": -1.35,
+    "CSCO.US": 1.29,
+    "DASH.US": 3.6,
+    "DDOG.US": -5.19,
+    "DELL.US": -8.85,
+    "EIX.US": -3.12,
+    "ESTC.US": -2.36,
+    "ETN.US": 0.14,
+    "FFIV.US": 3.02,
+    "FROG.US": -2.88,
+    "FSLY.US": -2.77,
+    "FTNT.US": 1.0,
+    "GE.US": 3.34,
+    "GENB.US": -8.75,
+    "GILD.US": -1.87,
+    "GLW.US": 0.83,
+    "GOOG.US": -1.32,
+    "GOOGL.US": -1.15,
+    "GWRE.US": -1.92,
+    "HBR.US": -1.17,
+    "HOOD.US": -2.99,
+    "HUBS.US": -3.57,
+    "HWM.US": 5.52,
+    "IBM.US": -1.11,
+    "ILMN.US": -1.46,
+    "INTC.US": 2.57,
+    "IOT.US": 0.05,
+    "JPM.US": -0.09,
+    "KLAC.US": 4.29,
+    "KRMN.US": -2.74,
+    "LITE.US": 4.01,
+    "LLY.US": 0.36,
+    "LMND.US": 2.7,
+    "LMT.US": -1.3,
+    "LQDW.US": 0.22,
+    "LRCX.US": 2.41,
+    "MCHP.US": 4.02,
+    "MDB.US": -2.97,
+    "META.US": 5.85,
+    "MRK.US": -0.22,
+    "MRNA.US": -1.5,
+    "MRVL.US": 2.54,
+    "MSFT.US": -0.38,
+    "MU.US": 6.62,
+    "NEE.US": -2.9,
+    "NET.US": -6.48,
+    "NFLX.US": 3.17,
+    "NOW.US": -5.5,
+    "NTLA.US": -0.3,
+    "NTRA.US": 0.29,
+    "NTSK.US": -2.7,
+    "NU.US": 3.19,
+    "NVDA.US": 1.56,
+    "OKTA.US": -0.4,
+    "PANW.US": 0.16,
+    "PFE.US": -0.82,
+    "PLTR.US": -0.57,
+    "RBLX.US": 2.76,
+    "RBRK.US": -0.87,
+    "REGN.US": 0.53,
+    "RIVN.US": 8.81,
+    "RKLB.US": -1.46,
+    "RXRX.US": -1.59,
+    "SEI.US": -4.53,
+    "SHOP.US": 10.31,
+    "SIMO.US": 1.65,
+    "SITM.US": 8.68,
+    "SKHY.US": 3.39,
+    "SMTC.US": 4.85,
+    "SN.US": -2.27,
+    "SNDK.US": 0.19,
+    "SNOW.US": -5.15,
+    "SOFI.US": 0.71,
+    "SPCX.US": 3.98,
+    "SPOT.US": -0.29,
+    "STX.US": 0.98,
+    "SWKS.US": 3.71,
+    "SYM.US": -1.53,
+    "TEAM.US": -4.88,
+    "TEM.US": 0.92,
+    "TER.US": 6.78,
+    "TLTW.US": 0.19,
+    "TSLA.US": 0.37,
+    "TSM.US": 2.07,
+    "TTWO.US": 2.73,
+    "TWLO.US": -2.15,
+    "TWST.US": -2.2,
+    "TXG.US": 2.51,
+    "TXN.US": 2.25,
+    "U.US": 0.38,
+    "UBER.US": -0.3,
+    "V.US": -0.26,
+    "VEEV.US": -2.13,
+    "VRT.US": 1.07,
+    "WDC.US": 2.41,
+    "WGS.US": -6.28,
+    "WPM.US": 0.46,
+    "WRBY.US": 6.56,
+    "XYZ.US": 1.26,
+    "ZM.US": -1.22,
+    "ZS.US": -1.66
   },
   "today": {
     "00980A": {
@@ -6049,133 +6049,127 @@
     },
     "00401A": {
       "name": "主動摩根台灣鑫收",
-      "holdings_date": "2026/12/10",
+      "holdings_date": "2026/12/11",
       "holdings": [
         {
           "code": "2330",
           "name": "台積電",
           "lots": 388,
-          "weight": 19.12
+          "weight": 18.92
         },
         {
           "code": "2454",
           "name": "聯發科",
           "lots": 61,
-          "weight": 5.47
+          "weight": 5.22
         },
         {
           "code": "3711",
           "name": "日月光投控",
           "lots": 286,
-          "weight": 3.58
+          "weight": 3.4
         },
         {
           "code": "1477",
           "name": "聚陽",
           "lots": 450,
-          "weight": 2.86
+          "weight": 2.92
         },
         {
-          "code": "2891",
-          "name": "中信金",
-          "lots": 1787,
-          "weight": 2.52
+          "code": "2886",
+          "name": "兆豐金",
+          "lots": 2334,
+          "weight": 2.65
         },
         {
-          "code": "2379",
-          "name": "瑞昱",
-          "lots": 153,
-          "weight": 2.48
+          "code": "2603",
+          "name": "長榮",
+          "lots": 424,
+          "weight": 2.59
         },
         {
           "code": "1476",
           "name": "儒鴻",
           "lots": 264,
-          "weight": 2.4
+          "weight": 2.52
         },
         {
-          "code": "2603",
-          "name": "長榮",
-          "lots": 378,
-          "weight": 2.29
+          "code": "2891",
+          "name": "中信金",
+          "lots": 1787,
+          "weight": 2.47
+        },
+        {
+          "code": "2379",
+          "name": "瑞昱",
+          "lots": 153,
+          "weight": 2.39
         },
         {
           "code": "2884",
           "name": "玉山金",
           "lots": 2361,
-          "weight": 2.19
+          "weight": 2.24
         },
         {
-          "code": "2886",
-          "name": "兆豐金",
-          "lots": 1906,
-          "weight": 2.07
+          "code": "6285",
+          "name": "啟碁",
+          "lots": 425,
+          "weight": 2.04
         },
         {
           "code": "2303",
           "name": "聯電",
           "lots": 1003,
-          "weight": 2.06
+          "weight": 2.03
         },
         {
           "code": "6669",
           "name": "緯穎",
           "lots": 59,
-          "weight": 2.06
+          "weight": 2.02
         },
         {
           "code": "5904",
           "name": "寶雅",
           "lots": 1208,
-          "weight": 1.99
-        },
-        {
-          "code": "3443",
-          "name": "創意",
-          "lots": 12,
-          "weight": 1.84
+          "weight": 1.98
         },
         {
           "code": "5347",
           "name": "世界",
           "lots": 637,
-          "weight": 1.77
+          "weight": 1.75
         },
         {
           "code": "3231",
           "name": "緯創",
           "lots": 475,
-          "weight": 1.74
+          "weight": 1.72
         },
         {
-          "code": "6223",
-          "name": "旺矽",
-          "lots": 16,
-          "weight": 1.73
+          "code": "3443",
+          "name": "創意",
+          "lots": 12,
+          "weight": 1.72
         },
         {
           "code": "2382",
           "name": "廣達",
           "lots": 266,
-          "weight": 1.66
+          "weight": 1.69
         },
         {
-          "code": "6285",
-          "name": "啟碁",
-          "lots": 331,
-          "weight": 1.63
+          "code": "6223",
+          "name": "旺矽",
+          "lots": 16,
+          "weight": 1.62
         },
         {
           "code": "3491",
           "name": "昇達科",
           "lots": 44,
-          "weight": 1.63
-        },
-        {
-          "code": "3008",
-          "name": "大立光",
-          "lots": 15,
-          "weight": 1.52
+          "weight": 1.54
         },
         {
           "code": "2881",
@@ -6184,106 +6178,112 @@
           "weight": 1.49
         },
         {
-          "code": "2059",
-          "name": "川湖",
-          "lots": 9,
-          "weight": 1.46
-        },
-        {
-          "code": "2360",
-          "name": "致茂",
-          "lots": 54,
-          "weight": 1.43
+          "code": "3008",
+          "name": "大立光",
+          "lots": 15,
+          "weight": 1.44
         },
         {
           "code": "8464",
           "name": "億豐",
           "lots": 163,
-          "weight": 1.39
+          "weight": 1.43
+        },
+        {
+          "code": "2059",
+          "name": "川湖",
+          "lots": 9,
+          "weight": 1.37
+        },
+        {
+          "code": "2360",
+          "name": "致茂",
+          "lots": 54,
+          "weight": 1.34
         },
         {
           "code": "2308",
           "name": "台達電",
           "lots": 56,
-          "weight": 1.37
-        },
-        {
-          "code": "2313",
-          "name": "華通",
-          "lots": 253,
-          "weight": 1.34
+          "weight": 1.3
         },
         {
           "code": "2890",
           "name": "永豐金",
           "lots": 1443,
-          "weight": 1.23
+          "weight": 1.27
         },
         {
-          "code": "7828",
-          "name": "創新服務",
-          "lots": 39,
-          "weight": 1.22
+          "code": "2313",
+          "name": "華通",
+          "lots": 253,
+          "weight": 1.25
         },
         {
           "code": "2883",
           "name": "凱基金",
           "lots": 1786,
-          "weight": 1.21
+          "weight": 1.22
+        },
+        {
+          "code": "7828",
+          "name": "創新服務",
+          "lots": 39,
+          "weight": 1.14
         },
         {
           "code": "5274",
           "name": "信驊",
           "lots": 4,
-          "weight": 1.2
-        },
-        {
-          "code": "6187",
-          "name": "萬潤",
-          "lots": 61,
           "weight": 1.12
         },
         {
           "code": "3653",
           "name": "健策",
           "lots": 9,
-          "weight": 1.11
+          "weight": 1.07
+        },
+        {
+          "code": "6187",
+          "name": "萬潤",
+          "lots": 61,
+          "weight": 1.05
         },
         {
           "code": "2357",
           "name": "華碩",
           "lots": 54,
-          "weight": 0.97
+          "weight": 0.98
         },
         {
           "code": "2412",
           "name": "中華電",
           "lots": 232,
-          "weight": 0.92
+          "weight": 0.95
         },
         {
-          "code": "6147",
-          "name": "頎邦",
-          "lots": 265,
-          "weight": 0.87
-        },
-        {
-          "code": "4958",
-          "name": "臻鼎-KY",
-          "lots": 105,
-          "weight": 0.84
-        },
-        {
-          "code": "2455",
-          "name": "全新",
-          "lots": 108,
-          "weight": 0.84
+          "code": "3661",
+          "name": "世芯-KY",
+          "lots": 10,
+          "weight": 0.91
         },
         {
           "code": "2882",
           "name": "國泰金",
           "lots": 366,
+          "weight": 0.83
+        },
+        {
+          "code": "6147",
+          "name": "頎邦",
+          "lots": 265,
           "weight": 0.82
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY",
+          "lots": 105,
+          "weight": 0.79
         },
         {
           "code": "2887",
@@ -6292,28 +6292,34 @@
           "weight": 0.79
         },
         {
-          "code": "2383",
-          "name": "台光電",
-          "lots": 8,
-          "weight": 0.77
+          "code": "2455",
+          "name": "全新",
+          "lots": 108,
+          "weight": 0.78
         },
         {
           "code": "4904",
           "name": "遠傳",
           "lots": 292,
+          "weight": 0.74
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "lots": 8,
           "weight": 0.72
         },
         {
           "code": "6515",
           "name": "穎崴",
           "lots": 7,
-          "weight": 0.63
+          "weight": 0.59
         },
         {
           "code": "1303",
           "name": "南亞",
           "lots": 95,
-          "weight": 0.55
+          "weight": 0.51
         },
         {
           "code": "2317",
@@ -6325,31 +6331,31 @@
           "code": "7769",
           "name": "鴻勁",
           "lots": 6,
-          "weight": 0.45
+          "weight": 0.42
         },
         {
           "code": "3037",
           "name": "欣興",
           "lots": 27,
-          "weight": 0.43
+          "weight": 0.4
         },
         {
           "code": "2327",
           "name": "國巨",
           "lots": 46,
-          "weight": 0.39
+          "weight": 0.37
         },
         {
           "code": "1216",
           "name": "統一",
           "lots": 148,
-          "weight": 0.27
+          "weight": 0.28
         },
         {
           "code": "2912",
           "name": "統一超",
           "lots": 48,
-          "weight": 0.23
+          "weight": 0.24
         },
         {
           "code": "3034",
@@ -6367,7 +6373,7 @@
           "code": "2345",
           "name": "智邦",
           "lots": 2,
-          "weight": 0.1
+          "weight": 0.09
         },
         {
           "code": "2885",
@@ -7909,79 +7915,79 @@
     },
     "00405A": {
       "name": "主動富邦台灣龍耀",
-      "holdings_date": "2026/12/10",
+      "holdings_date": "2026/12/11",
       "holdings": [
         {
           "code": "2330",
           "name": "台積電",
           "lots": 769,
-          "weight": 8.73
+          "weight": 9.1
         },
         {
           "code": "2454",
           "name": "聯發科",
           "lots": 374,
-          "weight": 7.64
+          "weight": 7.67
         },
         {
           "code": "2345",
           "name": "智邦",
           "lots": 780,
-          "weight": 7.07
+          "weight": 7.05
         },
         {
           "code": "6223",
           "name": "旺矽",
           "lots": 283,
-          "weight": 6.73
+          "weight": 6.63
         },
         {
           "code": "5274",
           "name": "信驊",
           "lots": 103,
-          "weight": 6.62
+          "weight": 6.52
         },
         {
           "code": "3665",
           "name": "貿聯-KY",
           "lots": 665,
-          "weight": 5.13
+          "weight": 5.07
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "lots": 358,
-          "weight": 4.88
+          "weight": 4.81
         },
         {
           "code": "2383",
           "name": "台光電",
           "lots": 212,
-          "weight": 4.53
+          "weight": 4.48
         },
         {
           "code": "3653",
           "name": "健策",
           "lots": 160,
-          "weight": 4.39
+          "weight": 4.44
         },
         {
           "code": "2368",
           "name": "金像電",
           "lots": 1127,
-          "weight": 4.36
+          "weight": 4.3
         },
         {
           "code": "3037",
           "name": "欣興",
           "lots": 1030,
-          "weight": 3.72
+          "weight": 3.66
         },
         {
           "code": "3443",
           "name": "創意",
           "lots": 104,
-          "weight": 3.68
+          "weight": 3.62
         },
         {
           "code": "3711",
@@ -7993,49 +7999,49 @@
           "code": "3661",
           "name": "世芯-KY",
           "lots": 151,
-          "weight": 3.38
+          "weight": 3.35
         },
         {
           "code": "8996",
           "name": "高力",
           "lots": 400,
-          "weight": 2.78
+          "weight": 2.86
         },
         {
           "code": "8046",
           "name": "南電",
           "lots": 799,
-          "weight": 2.64
+          "weight": 2.6
         },
         {
           "code": "2059",
           "name": "川湖",
           "lots": 50,
-          "weight": 1.76
+          "weight": 1.73
         },
         {
           "code": "6669",
           "name": "緯穎",
           "lots": 99,
-          "weight": 0.79
+          "weight": 0.82
         },
         {
           "code": "2379",
           "name": "瑞昱",
           "lots": 200,
-          "weight": 0.75
+          "weight": 0.76
         },
         {
           "code": "6187",
           "name": "萬潤",
           "lots": 148,
-          "weight": 0.63
+          "weight": 0.62
         },
         {
-          "code": "6415",
-          "name": "矽力*-KY",
-          "lots": 350,
-          "weight": 0.59
+          "code": "6446",
+          "name": "藥華藥",
+          "lots": 72,
+          "weight": 0.54
         },
         {
           "code": "2308",
@@ -8044,16 +8050,10 @@
           "weight": 0.53
         },
         {
-          "code": "6446",
-          "name": "藥華藥",
-          "lots": 72,
-          "weight": 0.51
-        },
-        {
           "code": "3533",
           "name": "嘉澤",
           "lots": 21,
-          "weight": 0.18
+          "weight": 0.17
         },
         {
           "code": "5347",
@@ -8065,7 +8065,7 @@
           "code": "6285",
           "name": "啟碁",
           "lots": 100,
-          "weight": 0.11
+          "weight": 0.12
         },
         {
           "code": "2449",
@@ -10831,7 +10831,7 @@
     },
     "00419A": {
       "name": "主動施羅德AI台股",
-      "holdings_date": "2026/12/10",
+      "holdings_date": "2026/12/11",
       "holdings": [
         {
           "code": "2383",
