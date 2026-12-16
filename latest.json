@@ -216,12 +216,12 @@
     "8299": 1560.0,
     "8358": 253.5,
     "8415": 50.8,
-    "0006.HK": 64.25,
+    "0006.HK": 64.05,
     "000660.KS": 1176000.0,
     "005930.KS": 174000.0,
     "007660.KS": 76600.0,
     "009150.KS": 946000.0,
-    "1347.HK": 72.85,
+    "1347.HK": 72.7,
     "1605.JP": 3144.0,
     "1802.JP": 3362.0,
     "1812.JP": 4675.0,
@@ -273,9 +273,9 @@
     "6762.JP": 2517.5,
     "6857.JP": 25780.0,
     "6861.JP": 14485.0,
-    "688072.SH": 646.78,
-    "688200.SH": 254.96,
-    "688256.SH": 959.0,
+    "688072.SH": 637.79,
+    "688200.SH": 254.93,
+    "688256.SH": 949.5,
     "6890.JP": 6693.0,
     "6902.JP": 1951.5,
     "6954.JP": 5575.0,
@@ -681,12 +681,12 @@
     "8299": 9.86,
     "8358": 6.29,
     "8415": 0.0,
-    "0006.HK": -0.46,
+    "0006.HK": -0.77,
     "000660.KS": 1.82,
     "005930.KS": 1.34,
     "007660.KS": 0.66,
     "009150.KS": 4.07,
-    "1347.HK": -0.88,
+    "1347.HK": -1.09,
     "1605.JP": -2.6,
     "1802.JP": -1.44,
     "1812.JP": -1.56,
@@ -738,9 +738,9 @@
     "6762.JP": 2.13,
     "6857.JP": 0.21,
     "6861.JP": -1.33,
-    "688072.SH": -0.5,
-    "688200.SH": -1.46,
-    "688256.SH": -2.74,
+    "688072.SH": -1.89,
+    "688200.SH": -1.48,
+    "688256.SH": -3.7,
     "6890.JP": 2.86,
     "6902.JP": -0.79,
     "6954.JP": 2.01,
@@ -1858,199 +1858,199 @@
     },
     "00983A": {
       "name": "主動中信ARK創新",
-      "holdings_date": "2026/12/14",
+      "holdings_date": "2026/12/15",
       "holdings": [
         {
           "code": "SPCX.US",
           "name": "SpaceX",
           "lots": 14,
-          "weight": 9.24
+          "weight": 9.27
         },
         {
           "code": "TSLA.US",
           "name": "Tesla",
           "lots": 5,
-          "weight": 8.78
+          "weight": 8.84
         },
         {
           "code": "SHOP.US",
           "name": "Shopify",
           "lots": 8,
-          "weight": 5.89
+          "weight": 6.02
         },
         {
           "code": "AMZN.US",
           "name": "Amazon",
           "lots": 4,
-          "weight": 5.3
+          "weight": 5.23
         },
         {
           "code": "META.US",
           "name": "Meta",
           "lots": 1,
-          "weight": 4.91
+          "weight": 4.88
         },
         {
           "code": "PLTR.US",
           "name": "Palantir Technologies",
           "lots": 5,
-          "weight": 4.31
+          "weight": 4.35
         },
         {
           "code": "AMD.US",
           "name": "AMD",
           "lots": 2,
-          "weight": 4.19
-        },
-        {
-          "code": "MSFT.US",
-          "name": "Microsoft",
-          "lots": 2,
-          "weight": 4.14
+          "weight": 4.24
         },
         {
           "code": "TEM.US",
           "name": "Tempus",
           "lots": 16,
-          "weight": 4.01
+          "weight": 4.0
+        },
+        {
+          "code": "MSFT.US",
+          "name": "Microsoft",
+          "lots": 2,
+          "weight": 3.93
         },
         {
           "code": "GOOG.US",
           "name": "Alphabet - Class C Capital Stock",
           "lots": 3,
-          "weight": 3.51
+          "weight": 3.44
         },
         {
           "code": "TWST.US",
           "name": "Twist Bioscience",
-          "lots": 7,
-          "weight": 3.04
+          "lots": 6,
+          "weight": 3.02
+        },
+        {
+          "code": "TSM.US",
+          "name": "TSMC(ADR)",
+          "lots": 2,
+          "weight": 2.91
         },
         {
           "code": "XYZ.US",
           "name": "Block",
           "lots": 9,
-          "weight": 2.93
-        },
-        {
-          "code": "TSM.US",
-          "name": "TSMC(ADR)",
-          "lots": 1,
-          "weight": 2.74
+          "weight": 2.87
         },
         {
           "code": "TXG.US",
           "name": "10x Genomics",
           "lots": 10,
-          "weight": 2.67
+          "weight": 2.69
         },
         {
           "code": "NET.US",
           "name": "Cloudflare",
           "lots": 1,
-          "weight": 2.4
-        },
-        {
-          "code": "CRSP.US",
-          "name": "CRISPR Therapeutics",
-          "lots": 12,
-          "weight": 2.09
+          "weight": 2.63
         },
         {
           "code": "HOOD.US",
           "name": "Robinhood Markets",
           "lots": 7,
-          "weight": 2.05
+          "weight": 1.95
         },
         {
-          "code": "CRCL.US",
-          "name": "Circle",
-          "lots": 10,
-          "weight": 1.96
+          "code": "CRSP.US",
+          "name": "CRISPR Therapeutics",
+          "lots": 11,
+          "weight": 1.9
         },
         {
           "code": "NVDA.US",
           "name": "NVIDIA",
           "lots": 3,
-          "weight": 1.94
+          "weight": 1.86
+        },
+        {
+          "code": "CRCL.US",
+          "name": "Circle",
+          "lots": 10,
+          "weight": 1.83
         },
         {
           "code": "BEAM.US",
           "name": "Beam Therapeutics",
-          "lots": 15,
-          "weight": 1.82
-        },
-        {
-          "code": "GOOGL.US",
-          "name": "Alphabet - Class A Common Stock",
-          "lots": 1,
-          "weight": 1.61
+          "lots": 14,
+          "weight": 1.7
         },
         {
           "code": "RKLB.US",
           "name": "Rocket Lab",
           "lots": 6,
-          "weight": 1.56
+          "weight": 1.7
         },
         {
-          "code": "CRWD.US",
-          "name": "CrowdStrike Holdings",
+          "code": "GOOGL.US",
+          "name": "Alphabet - Class A Common Stock",
           "lots": 1,
-          "weight": 1.49
+          "weight": 1.58
         },
         {
           "code": "NTRA.US",
           "name": "Natera",
           "lots": 1,
-          "weight": 1.33
+          "weight": 1.37
         },
         {
           "code": "NTLA.US",
           "name": "Intellia Therapeutics",
           "lots": 32,
-          "weight": 1.31
-        },
-        {
-          "code": "RXRX.US",
-          "name": "Recursion Pharmaceuticals",
-          "lots": 82,
-          "weight": 1.0
-        },
-        {
-          "code": "BWXT.US",
-          "name": "BWX Technologies",
-          "lots": 1,
-          "weight": 0.8
+          "weight": 1.29
         },
         {
           "code": "ANT.US",
           "name": "Anthropic",
           "lots": 1,
-          "weight": 0.61
+          "weight": 1.04
+        },
+        {
+          "code": "CRWD.US",
+          "name": "CrowdStrike Holdings",
+          "lots": 1,
+          "weight": 1.02
+        },
+        {
+          "code": "RXRX.US",
+          "name": "Recursion Pharmaceuticals",
+          "lots": 82,
+          "weight": 0.96
+        },
+        {
+          "code": "BWXT.US",
+          "name": "BWX Technologies",
+          "lots": 1,
+          "weight": 0.78
         },
         {
           "code": "BLSH.US",
           "name": "Bullish",
           "lots": 5,
-          "weight": 0.52
+          "weight": 0.54
         },
         {
           "code": "BMNR.US",
           "name": "BitMine",
           "lots": 9,
-          "weight": 0.48
+          "weight": 0.46
         },
         {
           "code": "WGS.US",
           "name": "GeneDx",
           "lots": 2,
-          "weight": 0.45
+          "weight": 0.44
         },
         {
           "code": "SOFI.US",
           "name": "SoFi Technologies",
           "lots": 2,
-          "weight": 0.15
+          "weight": 0.14
         }
       ]
     },
@@ -3022,7 +3022,7 @@
     },
     "00983D": {
       "name": "主動富邦複合收益",
-      "holdings_date": "2026/12/14",
+      "holdings_date": "2026/12/15",
       "holdings": [
         {
           "code": "TLTW.US",
@@ -3034,7 +3034,7 @@
           "code": "LQDW.US",
           "name": "iShares LQD Premium Income+ ETF",
           "lots": 93,
-          "weight": 7.92
+          "weight": 7.93
         }
       ]
     },
@@ -8967,61 +8967,49 @@
     },
     "00409A": {
       "name": "主動復華全球50",
-      "holdings_date": "2026/12/14",
+      "holdings_date": "2026/12/15",
       "holdings": [
         {
           "code": "SPCX.US",
           "name": "SpaceX",
           "lots": 191,
-          "weight": 9.73
+          "weight": 9.82
         },
         {
           "code": "PLTR.US",
           "name": "Palantir Technologies",
           "lots": 125,
-          "weight": 7.65
+          "weight": 7.69
         },
         {
-          "code": "PANW.US",
-          "name": "Palo Alto",
-          "lots": 33,
-          "weight": 5.01
+          "code": "ANT.US",
+          "name": "Anthropic",
+          "lots": 119,
+          "weight": 5.3
         },
         {
           "code": "NET.US",
           "name": "Cloudflare",
           "lots": 44,
-          "weight": 4.82
+          "weight": 5.28
+        },
+        {
+          "code": "PANW.US",
+          "name": "Palo Alto",
+          "lots": 33,
+          "weight": 5.09
         },
         {
           "code": "CRWD.US",
           "name": "CrowdStrike Holdings",
           "lots": 55,
-          "weight": 4.33
-        },
-        {
-          "code": "ANT.US",
-          "name": "Anthropic",
-          "lots": 99,
-          "weight": 4.23
-        },
-        {
-          "code": "2383",
-          "name": "台光電",
-          "lots": 103,
-          "weight": 3.95
+          "weight": 4.39
         },
         {
           "code": "NTSK.US",
           "name": "Netskope",
           "lots": 279,
-          "weight": 3.17
-        },
-        {
-          "code": "COHR.US",
-          "name": "Coherent",
-          "lots": 36,
-          "weight": 3.16
+          "weight": 3.27
         },
         {
           "code": "ANET.US",
@@ -9030,28 +9018,28 @@
           "weight": 3.15
         },
         {
+          "code": "COHR.US",
+          "name": "Coherent",
+          "lots": 36,
+          "weight": 3.13
+        },
+        {
           "code": "META.US",
           "name": "Meta",
           "lots": 13,
-          "weight": 3.09
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐",
-          "lots": 114,
-          "weight": 2.79
+          "weight": 3.06
         },
         {
           "code": "FROG.US",
           "name": "JFrog",
           "lots": 68,
-          "weight": 2.48
+          "weight": 2.52
         },
         {
-          "code": "LLY.US",
-          "name": "Eli Lilly",
-          "lots": 5,
-          "weight": 2.36
+          "code": "2383",
+          "name": "台光電",
+          "lots": 68,
+          "weight": 2.51
         },
         {
           "code": "BE.US",
@@ -9060,58 +9048,82 @@
           "weight": 2.33
         },
         {
+          "code": "LLY.US",
+          "name": "Eli Lilly",
+          "lots": 5,
+          "weight": 2.32
+        },
+        {
           "code": "REGN.US",
           "name": "Regeneron Pharmaceuticals",
           "lots": 6,
-          "weight": 2.22
-        },
-        {
-          "code": "MRNA.US",
-          "name": "Moderna",
-          "lots": 27,
-          "weight": 2.15
+          "weight": 2.16
         },
         {
           "code": "GOOGL.US",
           "name": "Alphabet - Class A Common Stock",
           "lots": 23,
-          "weight": 2.13
+          "weight": 2.08
+        },
+        {
+          "code": "MRNA.US",
+          "name": "Moderna",
+          "lots": 27,
+          "weight": 2.06
+        },
+        {
+          "code": "CSCO.US",
+          "name": "Cisco",
+          "lots": 49,
+          "weight": 2.0
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "lots": 84,
+          "weight": 1.93
         },
         {
           "code": "3653",
           "name": "健策",
           "lots": 37,
-          "weight": 1.95
+          "weight": 1.85
         },
         {
           "code": "2345",
           "name": "智邦",
           "lots": 111,
-          "weight": 1.93
+          "weight": 1.83
         },
         {
           "code": "AMZN.US",
           "name": "Amazon",
           "lots": 20,
-          "weight": 1.8
+          "weight": 1.77
         },
         {
-          "code": "TTWO.US",
-          "name": "Take-Two",
-          "lots": 24,
-          "weight": 1.75
+          "code": "FTNT.US",
+          "name": "Fortinet",
+          "lots": 28,
+          "weight": 1.66
         },
         {
-          "code": "CSCO.US",
-          "name": "Cisco",
-          "lots": 39,
-          "weight": 1.61
+          "code": "LSCC.US",
+          "name": "Lattice Semiconductor",
+          "lots": 29,
+          "weight": 1.57
         },
         {
           "code": "RBRK.US",
           "name": "Rubrik",
           "lots": 40,
-          "weight": 1.38
+          "weight": 1.47
+        },
+        {
+          "code": "ZS.US",
+          "name": "Zscaler",
+          "lots": 15,
+          "weight": 1.34
         },
         {
           "code": "AVGO.US",
@@ -9120,69 +9132,45 @@
           "weight": 1.33
         },
         {
-          "code": "ZS.US",
-          "name": "Zscaler",
-          "lots": 15,
-          "weight": 1.32
-        },
-        {
-          "code": "FTNT.US",
-          "name": "Fortinet",
-          "lots": 22,
-          "weight": 1.28
-        },
-        {
           "code": "OKTA.US",
           "name": "Okta",
           "lots": 18,
-          "weight": 1.23
+          "weight": 1.28
         },
         {
-          "code": "8996",
-          "name": "高力",
-          "lots": 100,
-          "weight": 1.22
-        },
-        {
-          "code": "3037",
-          "name": "欣興",
-          "lots": 192,
-          "weight": 1.22
-        },
-        {
-          "code": "MSFT.US",
-          "name": "Microsoft",
-          "lots": 7,
-          "weight": 1.06
-        },
-        {
-          "code": "LSCC.US",
-          "name": "Lattice Semiconductor",
+          "code": "SHOP.US",
+          "name": "Shopify",
           "lots": 19,
-          "weight": 1.01
-        },
-        {
-          "code": "SNOW.US",
-          "name": "Snowflake",
-          "lots": 10,
-          "weight": 1.01
+          "weight": 1.1
         },
         {
           "code": "NTRA.US",
           "name": "Natera",
           "lots": 10,
-          "weight": 1.0
+          "weight": 1.02
+        },
+        {
+          "code": "SNOW.US",
+          "name": "Snowflake",
+          "lots": 10,
+          "weight": 1.02
         },
         {
           "code": "SEI.US",
           "name": "Solaris Energy Infrastructure",
           "lots": 47,
-          "weight": 0.98
+          "weight": 0.97
         },
         {
-          "code": "U.US",
-          "name": "Unity Software",
-          "lots": 33,
+          "code": "TTWO.US",
+          "name": "Take-Two",
+          "lots": 12,
+          "weight": 0.86
+        },
+        {
+          "code": "MSFT.US",
+          "name": "Microsoft",
+          "lots": 4,
           "weight": 0.58
         },
         {
@@ -9192,10 +9180,22 @@
           "weight": 0.57
         },
         {
+          "code": "U.US",
+          "name": "Unity Software",
+          "lots": 33,
+          "weight": 0.55
+        },
+        {
           "code": "IBM.US",
           "name": "IBM",
           "lots": 5,
-          "weight": 0.47
+          "weight": 0.46
+        },
+        {
+          "code": "APP.US",
+          "name": "Applovin",
+          "lots": 3,
+          "weight": 0.45
         },
         {
           "code": "SN.US",
@@ -9207,7 +9207,7 @@
           "code": "AVAV.US",
           "name": "AeroVironment",
           "lots": 9,
-          "weight": 0.41
+          "weight": 0.4
         },
         {
           "code": "SPOT.US",
@@ -9216,16 +9216,16 @@
           "weight": 0.32
         },
         {
-          "code": "NEE.US",
-          "name": "NextEra Energy",
-          "lots": 10,
-          "weight": 0.28
-        },
-        {
           "code": "ESLT.US",
           "name": "Elbit Systems",
           "lots": 1,
           "weight": 0.28
+        },
+        {
+          "code": "NEE.US",
+          "name": "NextEra Energy",
+          "lots": 10,
+          "weight": 0.27
         },
         {
           "code": "WPM.US",
@@ -9237,7 +9237,7 @@
           "code": "DASH.US",
           "name": "DoorDash",
           "lots": 4,
-          "weight": 0.24
+          "weight": 0.23
         },
         {
           "code": "TXN.US",
@@ -9248,12 +9248,6 @@
         {
           "code": "AAPL.US",
           "name": "Apple",
-          "lots": 1,
-          "weight": 0.12
-        },
-        {
-          "code": "TSM.US",
-          "name": "TSMC(ADR)",
           "lots": 1,
           "weight": 0.11
         },
@@ -10449,163 +10443,163 @@
     },
     "00420A": {
       "name": "主動野村亞洲科技",
-      "holdings_date": "2026/12/14",
+      "holdings_date": "2026/12/15",
       "holdings": [
         {
           "code": "2330",
           "name": "台積電",
-          "lots": 24,
-          "weight": 9.97
+          "lots": 22,
+          "weight": 9.13
         },
         {
           "code": "6857.JP",
           "name": "Advantest",
           "lots": 6,
-          "weight": 7.14
+          "weight": 7.09
         },
         {
           "code": "009150.KS",
           "name": "Samsung Elec Mech",
           "lots": 1,
-          "weight": 6.49
+          "weight": 6.56
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "lots": 13,
-          "weight": 6.15
+          "weight": 5.95
         },
         {
           "code": "3037",
           "name": "欣興",
           "lots": 48,
-          "weight": 5.89
+          "weight": 5.61
         },
         {
           "code": "3081",
           "name": "聯亞",
           "lots": 19,
-          "weight": 5.47
+          "weight": 5.38
         },
         {
           "code": "2383",
           "name": "台光電",
           "lots": 7,
-          "weight": 5.19
+          "weight": 5.15
         },
         {
           "code": "6981.JP",
           "name": "Murata Mfg.",
           "lots": 19,
-          "weight": 4.25
-        },
-        {
-          "code": "2454",
-          "name": "聯發科",
-          "lots": 6,
-          "weight": 4.2
+          "weight": 4.34
         },
         {
           "code": "6701.JP",
           "name": "NEC",
           "lots": 18,
-          "weight": 4.08
+          "weight": 4.26
+        },
+        {
+          "code": "3653",
+          "name": "健策",
+          "lots": 4,
+          "weight": 3.98
+        },
+        {
+          "code": "4004.JP",
+          "name": "Resonac",
+          "lots": 6,
+          "weight": 3.96
         },
         {
           "code": "5801.JP",
           "name": "Furukawa Electric",
           "lots": 46,
-          "weight": 3.81
+          "weight": 3.91
         },
         {
           "code": "3443",
           "name": "創意",
           "lots": 3,
-          "weight": 3.64
+          "weight": 3.74
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "lots": 5,
+          "weight": 3.48
         },
         {
           "code": "3711",
           "name": "日月光投控",
           "lots": 33,
-          "weight": 3.37
-        },
-        {
-          "code": "4004.JP",
-          "name": "Resonac",
-          "lots": 5,
-          "weight": 3.25
+          "weight": 3.3
         },
         {
           "code": "005930.KS",
           "name": "SAMSUNG ELEC",
           "lots": 3,
-          "weight": 3.11
-        },
-        {
-          "code": "3653",
-          "name": "健策",
-          "lots": 3,
-          "weight": 3.06
+          "weight": 3.09
         },
         {
           "code": "6223",
           "name": "旺矽",
           "lots": 3,
-          "weight": 2.39
+          "weight": 2.3
         },
         {
           "code": "2455",
           "name": "全新",
           "lots": 32,
-          "weight": 1.92
+          "weight": 1.89
         },
         {
           "code": "6890.JP",
           "name": "Ferrotec",
           "lots": 6,
-          "weight": 1.71
+          "weight": 1.74
         },
         {
           "code": "8035.JP",
           "name": "Tokyo Electron",
           "lots": 5,
-          "weight": 1.68
+          "weight": 1.73
         },
         {
           "code": "6861.JP",
           "name": "Keyence",
           "lots": 2,
-          "weight": 1.66
-        },
-        {
-          "code": "4958",
-          "name": "臻鼎-KY",
-          "lots": 21,
-          "weight": 1.22
-        },
-        {
-          "code": "2059",
-          "name": "川湖",
-          "lots": 1,
-          "weight": 1.18
+          "weight": 1.68
         },
         {
           "code": "688256.SH",
           "name": "寒武紀",
           "lots": 1,
-          "weight": 1.13
+          "weight": 1.17
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY",
+          "lots": 21,
+          "weight": 1.17
+        },
+        {
+          "code": "2059",
+          "name": "川湖",
+          "lots": 1,
+          "weight": 1.15
         },
         {
           "code": "688200.SH",
           "name": "華峰測控",
           "lots": 3,
-          "weight": 0.94
+          "weight": 0.99
         },
         {
           "code": "688072.SH",
           "name": "拓荊科技",
           "lots": 1,
-          "weight": 0.85
+          "weight": 0.91
         }
       ]
     },
@@ -10821,13 +10815,13 @@
     },
     "00421A": {
       "name": "主動摩根日本鑫收",
-      "holdings_date": "2026/12/14",
+      "holdings_date": "2026/12/15",
       "holdings": [
         {
           "code": "8306.JP",
           "name": "MUFG",
-          "lots": 24,
-          "weight": 4.44
+          "lots": 23,
+          "weight": 4.37
         },
         {
           "code": "7203.JP",
@@ -10845,55 +10839,43 @@
           "code": "6501.JP",
           "name": "Hitachi",
           "lots": 9,
-          "weight": 3.2
+          "weight": 3.23
         },
         {
           "code": "6098.JP",
           "name": "Recruit Holdings",
-          "lots": 3,
-          "weight": 2.97
+          "lots": 2,
+          "weight": 3.0
         },
         {
           "code": "8316.JP",
           "name": "SMFG",
-          "lots": 16,
-          "weight": 2.85
+          "lots": 15,
+          "weight": 2.81
         },
         {
           "code": "6857.JP",
           "name": "Advantest",
           "lots": 1,
-          "weight": 2.7
+          "weight": 2.55
         },
         {
           "code": "8035.JP",
           "name": "Tokyo Electron",
           "lots": 4,
-          "weight": 2.29
+          "weight": 2.33
         },
         {
           "code": "6861.JP",
           "name": "Keyence",
           "lots": 2,
-          "weight": 2.23
+          "weight": 2.18
         },
         {
           "code": "8766.JP",
           "name": "Tokio Marine Holdings",
-          "lots": 64,
-          "weight": 2.15
-        },
-        {
-          "code": "4502.JP",
-          "name": "Takeda Pharmaceutical",
-          "lots": 4,
-          "weight": 1.82
-        },
-        {
-          "code": "8411.JP",
-          "name": "Mizuho Financial",
-          "lots": 4,
-          "weight": 1.81
+          "lots": 63,
+          "weight": 2.12
         },
         {
           "code": "8001.JP",
@@ -10902,40 +10884,52 @@
           "weight": 1.81
         },
         {
+          "code": "4502.JP",
+          "name": "Takeda Pharmaceutical",
+          "lots": 4,
+          "weight": 1.81
+        },
+        {
+          "code": "8411.JP",
+          "name": "Mizuho Financial",
+          "lots": 4,
+          "weight": 1.79
+        },
+        {
           "code": "8058.JP",
           "name": "Mitsubishi",
           "lots": 5,
-          "weight": 1.63
-        },
-        {
-          "code": "8031.JP",
-          "name": "MITSUI",
-          "lots": 5,
-          "weight": 1.6
+          "weight": 1.61
         },
         {
           "code": "9984.JP",
           "name": "SoftBank Group",
           "lots": 7,
-          "weight": 1.57
+          "weight": 1.59
         },
         {
           "code": "9433.JP",
           "name": "KDDI",
-          "lots": 9,
-          "weight": 1.57
+          "lots": 8,
+          "weight": 1.58
+        },
+        {
+          "code": "8031.JP",
+          "name": "MITSUI",
+          "lots": 5,
+          "weight": 1.58
         },
         {
           "code": "6503.JP",
           "name": "Mitsubishi Electric",
-          "lots": 5,
-          "weight": 1.43
+          "lots": 4,
+          "weight": 1.48
         },
         {
           "code": "285A.JP",
           "name": "Kioxia Holdings",
           "lots": 2,
-          "weight": 1.37
+          "weight": 1.35
         },
         {
           "code": "4063.JP",
@@ -10946,20 +10940,20 @@
         {
           "code": "7267.JP",
           "name": "HONDA MOTOR",
-          "lots": 10,
-          "weight": 1.12
+          "lots": 9,
+          "weight": 1.13
         },
         {
           "code": "7974.JP",
           "name": "Nintendo",
           "lots": 2,
-          "weight": 1.12
+          "weight": 1.09
         },
         {
           "code": "6752.JP",
           "name": "Panasonic Holdings",
           "lots": 6,
-          "weight": 1.08
+          "weight": 1.06
         },
         {
           "code": "6981.JP",
@@ -10971,49 +10965,49 @@
           "code": "9022.JP",
           "name": "Jr-Central",
           "lots": 3,
-          "weight": 0.96
-        },
-        {
-          "code": "7182.JP",
-          "name": "JAPAN POST BANK",
-          "lots": 5,
-          "weight": 0.91
+          "weight": 0.97
         },
         {
           "code": "7011.JP",
           "name": "Mitsubishi Heavy",
-          "lots": 5,
-          "weight": 0.9
+          "lots": 4,
+          "weight": 0.92
         },
         {
           "code": "4452.JP",
           "name": "KAO",
           "lots": 3,
-          "weight": 0.9
+          "weight": 0.91
         },
         {
           "code": "6702.JP",
           "name": "Fujitsu",
           "lots": 3,
-          "weight": 0.88
+          "weight": 0.9
+        },
+        {
+          "code": "7182.JP",
+          "name": "JAPAN POST BANK",
+          "lots": 5,
+          "weight": 0.9
         },
         {
           "code": "8725.JP",
           "name": "MS&AD Insurance Group Holdings",
           "lots": 2,
-          "weight": 0.88
+          "weight": 0.86
         },
         {
           "code": "8015.JP",
           "name": "Toyota Tsusho",
           "lots": 2,
-          "weight": 0.85
+          "weight": 0.83
         },
         {
           "code": "7269.JP",
           "name": "SUZUKI MOTOR",
           "lots": 6,
-          "weight": 0.8
+          "weight": 0.81
         },
         {
           "code": "2802.JP",
@@ -11028,22 +11022,16 @@
           "weight": 0.76
         },
         {
-          "code": "2914.JP",
-          "name": "Japan Tobacco",
-          "lots": 2,
-          "weight": 0.74
-        },
-        {
-          "code": "8591.JP",
-          "name": "ORIX",
-          "lots": 2,
-          "weight": 0.72
-        },
-        {
           "code": "4543.JP",
           "name": "Terumo",
           "lots": 4,
-          "weight": 0.71
+          "weight": 0.73
+        },
+        {
+          "code": "2914.JP",
+          "name": "Japan Tobacco",
+          "lots": 1,
+          "weight": 0.72
         },
         {
           "code": "6723.JP",
@@ -11052,14 +11040,14 @@
           "weight": 0.7
         },
         {
-          "code": "8795.JP",
-          "name": "T&D Holdings",
+          "code": "8591.JP",
+          "name": "ORIX",
           "lots": 2,
-          "weight": 0.69
+          "weight": 0.7
         },
         {
-          "code": "6954.JP",
-          "name": "FANUC",
+          "code": "8795.JP",
+          "name": "T&D Holdings",
           "lots": 2,
           "weight": 0.66
         },
@@ -11070,27 +11058,21 @@
           "weight": 0.66
         },
         {
+          "code": "6954.JP",
+          "name": "FANUC",
+          "lots": 1,
+          "weight": 0.64
+        },
+        {
           "code": "5802.JP",
           "name": "Sumitomo Electric",
           "lots": 7,
           "weight": 0.63
         },
         {
-          "code": "1812.JP",
-          "name": "KAJIMA",
-          "lots": 2,
-          "weight": 0.62
-        },
-        {
-          "code": "7013.JP",
-          "name": "IHI",
-          "lots": 3,
-          "weight": 0.61
-        },
-        {
-          "code": "8308.JP",
-          "name": "Resona",
-          "lots": 5,
+          "code": "9104.JP",
+          "name": "MOL",
+          "lots": 1,
           "weight": 0.61
         },
         {
@@ -11100,10 +11082,22 @@
           "weight": 0.6
         },
         {
-          "code": "9104.JP",
-          "name": "MOL",
-          "lots": 1,
+          "code": "8308.JP",
+          "name": "Resona",
+          "lots": 5,
           "weight": 0.6
+        },
+        {
+          "code": "7013.JP",
+          "name": "IHI",
+          "lots": 3,
+          "weight": 0.59
+        },
+        {
+          "code": "1812.JP",
+          "name": "KAJIMA",
+          "lots": 2,
+          "weight": 0.59
         },
         {
           "code": "9020.JP",
@@ -11115,7 +11109,7 @@
           "code": "1605.JP",
           "name": "INPEX CORPORATION",
           "lots": 2,
-          "weight": 0.55
+          "weight": 0.54
         },
         {
           "code": "6326.JP",
@@ -11127,19 +11121,19 @@
           "code": "6701.JP",
           "name": "NEC",
           "lots": 1,
-          "weight": 0.47
+          "weight": 0.5
         },
         {
-          "code": "4503.JP",
-          "name": "Astellas Pharma",
-          "lots": 2,
-          "weight": 0.47
+          "code": "7832.JP",
+          "name": "Bandai Namco Holdings",
+          "lots": 1,
+          "weight": 0.49
         },
         {
           "code": "9432.JP",
           "name": "NTT",
-          "lots": 45,
-          "weight": 0.47
+          "lots": 43,
+          "weight": 0.48
         },
         {
           "code": "8053.JP",
@@ -11148,21 +11142,15 @@
           "weight": 0.47
         },
         {
-          "code": "7832.JP",
-          "name": "Bandai Namco Holdings",
-          "lots": 1,
-          "weight": 0.47
+          "code": "4503.JP",
+          "name": "Astellas Pharma",
+          "lots": 2,
+          "weight": 0.46
         },
         {
           "code": "4568.JP",
           "name": "Daiichi Sankyo",
           "lots": 2,
-          "weight": 0.46
-        },
-        {
-          "code": "7936.JP",
-          "name": "Asics",
-          "lots": 1,
           "weight": 0.45
         },
         {
@@ -11172,39 +11160,45 @@
           "weight": 0.44
         },
         {
-          "code": "9697.JP",
-          "name": "CAPCOM",
-          "lots": 1,
-          "weight": 0.41
-        },
-        {
           "code": "7453.JP",
           "name": "Ryohin Keikaku",
           "lots": 1,
-          "weight": 0.4
+          "weight": 0.42
+        },
+        {
+          "code": "7936.JP",
+          "name": "Asics",
+          "lots": 1,
+          "weight": 0.42
+        },
+        {
+          "code": "9697.JP",
+          "name": "CAPCOM",
+          "lots": 1,
+          "weight": 0.42
         },
         {
           "code": "5108.JP",
           "name": "Bridgestone",
           "lots": 1,
-          "weight": 0.39
+          "weight": 0.41
         },
         {
           "code": "4684.JP",
           "name": "Obic",
           "lots": 1,
-          "weight": 0.39
+          "weight": 0.41
+        },
+        {
+          "code": "8697.JP",
+          "name": "Japan Exchange Group",
+          "lots": 2,
+          "weight": 0.38
         },
         {
           "code": "6762.JP",
           "name": "TDK",
           "lots": 2,
-          "weight": 0.38
-        },
-        {
-          "code": "8697.JP",
-          "name": "Japan Exchange Group",
-          "lots": 3,
           "weight": 0.38
         },
         {
@@ -11220,44 +11214,38 @@
           "weight": 0.35
         },
         {
-          "code": "8331.JP",
-          "name": "Chiba Bank",
-          "lots": 2,
-          "weight": 0.34
-        },
-        {
           "code": "5401.JP",
           "name": "NIPPON STEEL",
           "lots": 8,
+          "weight": 0.34
+        },
+        {
+          "code": "8331.JP",
+          "name": "Chiba Bank",
+          "lots": 2,
           "weight": 0.33
         },
         {
-          "code": "8473.JP",
-          "name": "SBI Holdings",
-          "lots": 2,
+          "code": "6361.JP",
+          "name": "Ebara",
+          "lots": 1,
           "weight": 0.31
         },
         {
           "code": "6902.JP",
           "name": "Denso",
           "lots": 2,
-          "weight": 0.31
+          "weight": 0.3
         },
         {
-          "code": "6361.JP",
-          "name": "Ebara",
+          "code": "8473.JP",
+          "name": "SBI Holdings",
           "lots": 1,
           "weight": 0.3
         },
         {
           "code": "3407.JP",
           "name": "Asahi Kasei",
-          "lots": 3,
-          "weight": 0.28
-        },
-        {
-          "code": "8750.JP",
-          "name": "Daiichi Life Group",
           "lots": 2,
           "weight": 0.28
         },
@@ -11265,6 +11253,12 @@
           "code": "4689.JP",
           "name": "LY",
           "lots": 8,
+          "weight": 0.27
+        },
+        {
+          "code": "8750.JP",
+          "name": "Daiichi Life Group",
+          "lots": 2,
           "weight": 0.27
         },
         {
@@ -11277,25 +11271,25 @@
           "code": "8136.JP",
           "name": "Sanrio",
           "lots": 4,
-          "weight": 0.26
-        },
-        {
-          "code": "7733.JP",
-          "name": "Olympus",
-          "lots": 2,
           "weight": 0.25
         },
         {
           "code": "9434.JP",
           "name": "SoftBank",
-          "lots": 17,
+          "lots": 16,
           "weight": 0.25
+        },
+        {
+          "code": "7733.JP",
+          "name": "Olympus",
+          "lots": 2,
+          "weight": 0.24
         },
         {
           "code": "6971.JP",
           "name": "Kyocera",
           "lots": 1,
-          "weight": 0.22
+          "weight": 0.23
         },
         {
           "code": "4661.JP",
@@ -11307,7 +11301,7 @@
           "code": "3382.JP",
           "name": "Seven & I Holdings",
           "lots": 1,
-          "weight": 0.21
+          "weight": 0.22
         },
         {
           "code": "5016.JP",
@@ -11322,15 +11316,15 @@
           "weight": 0.17
         },
         {
-          "code": "4755.JP",
-          "name": "Rakuten Group",
-          "lots": 4,
-          "weight": 0.15
-        },
-        {
           "code": "9602.JP",
           "name": "TOHO",
           "lots": 1,
+          "weight": 0.16
+        },
+        {
+          "code": "4755.JP",
+          "name": "Rakuten Group",
+          "lots": 4,
           "weight": 0.15
         },
         {
